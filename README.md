@@ -12,15 +12,15 @@ Working in the Trajectory sector, in partnership with the Motor and Propulsion s
 ### Notebooks (`treinee/`)
 
 - **`Zeze_triturado.ipynb`** — full-flight simulation of the Zezé rocket with [RocketPy](https://docs.rocketpy.org/), using real atmospheric data from NOAA's GFS model (with an ISA standard-atmosphere fallback), the team's drag curves, and the motor thrust curve.
-- **`simulador_raio_bocal.ipynb`** and **`simulador_raio_bocal_real-v2.ipynb` … `-v5.ipynb`** — successive versions of the nozzle-throat-radius simulator. They model the internal ballistics of the KNSB propellant with the official grain geometry, generate new thrust curves for different throat radii, and run a parametric sweep to find the most efficient throat size under a safe chamber-pressure limit, comparing apogee, total impulse, chamber pressure, and expansion ratio against the original design (original throat radius: 2.90 mm). Later versions embed the team's real files and launch conditions so they run directly in Google Colab, including a fixed official atmosphere/wind dataset for reproducibility (~515.35 m AGL apogee).
+- **`simulador_raio_bocal_real-v5.ipynb`** — the latest version of the nozzle-throat-radius simulator. Earlier versions (`simulador_raio_bocal.ipynb` and `-v2` … `-v4`) are kept in `archive/notebooks/`. They model the internal ballistics of the KNSB propellant with the official grain geometry, generate new thrust curves for different throat radii, and run a parametric sweep to find the most efficient throat size under a safe chamber-pressure limit, comparing apogee, total impulse, chamber pressure, and expansion ratio against the original design (original throat radius: 2.90 mm). Later versions embed the team's real files and launch conditions so they run directly in Google Colab, including a fixed official atmosphere/wind dataset for reproducibility (~515.35 m AGL apogee).
 
 > Note: the notebooks were written in Portuguese for my own understanding while learning simulation and Jupyter Notebook.
 
-### Data files (`treinee/`)
+### Data files (`data/`)
 
-- **`Dragcurve_Mach_OFF.csv`** / **`Dragcurve_Mach_ON.csv`** — aerodynamic drag curves (drag coefficient vs. Mach), with and without Mach correction.
-- **`Jorge triturado_Campeao.eng`** — thrust curve of the “Jorge” motor (I283 class) in RASP `.eng` format: thrust over time, second by second.
-- **`ZEZE LASC 2026`** — KML file with the rocket's trajectory/landing geography (Google Earth format).
+- **`drag-curve-mach-off.csv`** / **`drag-curve-mach-on.csv`** — aerodynamic drag curves (drag coefficient vs. Mach), with and without Mach correction.
+- **`jorge-motor-thrust-curve.eng`** — thrust curve of the “Jorge” motor (I283 class) in RASP `.eng` format: thrust over time, second by second.
+- **`zeze-lasc-2026.kml`** — KML file with the rocket's trajectory/landing geography (Google Earth format).
 
 ### Presentation
 
